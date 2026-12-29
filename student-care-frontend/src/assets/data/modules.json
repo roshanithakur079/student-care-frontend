@@ -1,0 +1,5 @@
+[
+  { "id": "home", "title": "Dashboard", "path": "/" },
+  { "id": "placements", "title": "Placements", "path": "/placements" },
+  { "id": "medical", "title": "Medical Wing", "path": "/medical" }
+]
